@@ -1,0 +1,326 @@
+/* 🎨 Paleta de cores */
+:root {
+  --rosa-claro: #fbe4ea;
+  --rosa-medio: #ffc5d3;
+  --rosa-pastel: #ffd8e2;
+  --branco: #ffffff;
+  --rosa-antigo: #ff84b9;
+  --texto-principal: #333;
+  --texto-secundario: #555;
+  --sombra-leve: rgba(0, 0, 0, 0.06);
+}
+
+/* 🔹 Navbar */
+.navbar {
+  background: linear-gradient(90deg, #FFC3C8, #FFDDE0);
+  padding: 10px 0;
+  box-shadow: 0 2px 8px var(--sombra-leve);
+}
+
+.navbar2 {
+  background-color: var(--rosa-pastel);
+}
+
+.nav-link {
+  display: block;
+  padding: 10px 14px;
+  color: white;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: #fdc9d0;
+  color: #fff;
+  font-weight: 600;
+  transform: scale(1.07);
+}
+
+/* 🔹 Corpo */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--rosa-claro);
+  color: var(--texto-principal);
+  line-height: 1.6;
+}
+
+/* 🔹 Container central */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* 🔹 Títulos e parágrafos */
+h1 {
+  font-size: 2.5rem;
+  color: var(--rosa-antigo);
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.1rem;
+  color: var(--texto-secundario);
+  margin-bottom: 2rem;
+}
+
+/* 🔹 Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background-color: var(--branco);
+  border-radius: 20px;
+  box-shadow: 0 4px 12px var(--sombra-leve);
+  padding: 2rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.card h2 {
+  color: var(--rosa-medio);
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 1.2rem;
+}
+
+.card a {
+  display: inline-block;
+  background-color: var(--rosa-medio);
+  color: white;
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.card a:hover {
+  background-color: var(--rosa-antigo);
+  transform: scale(1.05);
+}
+
+/* 🔹 Sobre o site */
+.sobre-site {
+  background: linear-gradient(180deg, #fdf4f5, #fbe4ea);
+  padding: 60px 20px;
+  text-align: center;
+  color: #3d3d3d;
+  border-radius: 20px;
+  margin-bottom: 3rem;
+}
+
+.sobre-site .titulo-principal {
+  font-size: 2.5rem;
+  color: #ff87a2;
+  margin-bottom: 10px;
+}
+
+.sobre-site .subtitulo {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  color: #6a6a6a;
+}
+
+/* 🔹 Benefícios */
+.beneficios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.beneficio {
+  background-color: var(--branco);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 4px 15px var(--sombra-leve);
+  transition: all 0.3s ease;
+}
+
+.beneficio:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.beneficio img {
+  max-width: 70px;
+  margin-bottom: 15px;
+}
+
+.beneficio h3 {
+  font-size: 1.3rem;
+  color: #ec6f91;
+  margin-bottom: 10px;
+}
+
+.beneficio p {
+  font-size: 1rem;
+  color: var(--texto-secundario);
+  line-height: 1.5;
+}
+
+:root {
+  --rosa-claro: #fbe4ea;
+  --rosa-medio: #ffc5d3;
+  --rosa-pastel: #ffd8e2;
+  --branco: #ffffff;
+  --rosa-antigo: #ff84b9;
+  --texto-principal: #333;
+  --texto-secundario: #555;
+  --sombra-leve: rgba(0, 0, 0, 0.06);
+}
+
+/* Container principal do carrossel */
+#custom-carousel {
+  margin-top: 80px;
+  height: 80vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Slide wrapper */
+#custom-carousel > div {
+  height: 100%;
+  position: relative;
+}
+
+/* Imagem com blur e leve zoom */
+#custom-carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(8px);
+  transform: scale(1.05);
+}
+
+/* REMOVIDO: camada rosa que cobria a imagem */
+#custom-carousel > div > div.bg-gradient-to-t {
+  display: none !important;
+}
+
+/* Texto centralizado */
+#custom-carousel > div > div.relative.z-10 {
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  padding: 0 1.5rem;
+  text-align: center;
+  color: white;
+  top: 0;
+  left: 0;
+}
+
+/* Título */
+#custom-carousel h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Parágrafo */
+#custom-carousel p {
+  max-width: 700px;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+}
+
+/* Centralizar as bolinhas (indicadores) */
+#custom-carousel .carousel-indicators,
+#custom-carousel .absolute.justify-center,
+#custom-carousel > div > div.flex.space-x-3 {
+  position: absolute !important;
+  bottom: 1rem !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  display: flex !important;
+  gap: 0.75rem;
+  z-index: 30 !important;
+}
+
+/* Estilo das bolinhas */
+#custom-carousel [data-carousel-slide-to] {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Bolinha ativa */
+#custom-carousel [aria-current="true"] {
+  background-color: var(--rosa-antigo);
+  box-shadow: 0 0 8px var(--rosa-antigo);
+}
+
+/* Botões (setas) */
+#custom-carousel button[data-carousel-prev],
+#custom-carousel button[data-carousel-next] {
+  position: absolute;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 1rem;
+  cursor: pointer;
+  color: white;
+  user-select: none;
+  background: transparent;
+  border: none;
+}
+
+#custom-carousel button[data-carousel-prev] {
+  left: 0;
+}
+
+#custom-carousel button[data-carousel-next] {
+  right: 0;
+}
+
+#custom-carousel button span {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 9999px;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+#custom-carousel button:hover span {
+  background-color: var(--rosa-antigo);
+  color: white;
+}
